@@ -26,6 +26,6 @@ I'm interested in **Machine Learning, Data Science, and Football Analytics**. I 
 
 ## 📫 Connect with Me
 
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/fahri-syaifullah-5027a6375/)
 - GitHub: [@fahrl](https://github.com/fahrl)
 - Google Scholar: [My Research Profile](https://scholar.google.com/citations?user=qPzUTqkAAAAJ)
